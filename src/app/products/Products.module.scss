@@ -1,0 +1,28 @@
+ .card {
+   background: var(--card);
+   color: var(--card-foreground);
+   border: 1px solid var(--border);
+   border-radius: var(--radius-lg);
+   padding: 16px;
+   transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+ }
+
+ .card:hover {
+   transform: translateY(-2px);
+   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+   border-color: var(--ring);
+ }
+
+ .title {
+   margin: 0 0 4px;
+   font-size: 1.125rem;
+   line-height: 1.25;
+   font-weight: 600;
+ }
+
+ .price {
+   margin: 0;
+   font-weight: 700;
+   color: var(--primary);
+ }
+
