@@ -23,6 +23,7 @@ export function useProducts( params: ProductsFilters & { page?: number } = {}, o
     const { data: swrData, isLoading, error } = useSWR<ProductsApiResponse>(key, fetcher, {
         fallbackData: options?.initialData,
         revalidateOnFocus: false,
+        keepPreviousData: true,
     })
 
     const pageInfo = useMemo(() => {
